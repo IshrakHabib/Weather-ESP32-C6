@@ -355,7 +355,7 @@ void connectWiFiAndTime() {
     Serial.print("IP Address: ");
     Serial.println(WiFi.localIP());
 
-    // Bangladesh Standard Time: UTC+6
+    // Time Set to: UTC+6 -- Make Changes according to desired TimeZone. 
     configTime(6 * 3600, 0, "pool.ntp.org");
 
     Serial.println("Synchronising time...");
