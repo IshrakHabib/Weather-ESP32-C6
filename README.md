@@ -8,6 +8,11 @@ The device also features automatic Wi-Fi reconnection, periodic weather updates,
 
 ---
 
+![Image](images/Example.jpg)
+
+
+---
+
 ## 📸 Project Overview
 
 This project transforms the Waveshare ESP32-C6 development board into a standalone desktop weather station.
