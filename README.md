@@ -8,8 +8,9 @@ The device also features automatic Wi-Fi reconnection, periodic weather updates,
 
 ---
 
-![Image](images/Example.jpg)
-
+<p align="center">
+<img src="images/Example.jpg" alt="Example Demo Image" width="400">
+</p>
 
 ---
 
